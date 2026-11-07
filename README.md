@@ -27,6 +27,7 @@ I write weekly on software engineering, architecture, and leadership. Join **50K
 - [Azure Developer Cheat Sheet](https://azurecheatsheet.com/) – Every Azure service on one page, 170+ of them in 19 categories ([repo](https://github.com/milanm/azure-cheat-sheet))
 - [Cloud Product Mapping](https://github.com/milanm/Cloud-Product-Mapping) – AWS, Azure, Google Cloud, and Oracle Cloud services side by side
 - [C# Cheat Sheet](https://github.com/milanm/csharp-cheatsheet) – Modern C# through C# 14, with examples labelled by version
+- [Milanovic Resume](https://github.com/milanm/Milanovic-Resume) – One-page, single-column resume template in LaTeX and Typst, with an ATS text check in CI
 - [aztree](https://github.com/milanm/aztree) – See where your Azure money went, as a treemap of the bill
 - [MicroGPT.cs](https://github.com/milanm/AutoGrad-Engine) – A complete GPT, training and inference, in about 600 lines of C#
 
