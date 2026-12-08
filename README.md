@@ -18,6 +18,14 @@ A 300-page guide to 63 laws and principles that shape software systems, teams, a
 
 I write weekly on software engineering, architecture, and leadership. Join **50K+ engineers** reading every week.
 
+Latest issues:
+
+<!-- NEWSLETTER-LIST:START -->
+- [Agents write 99% of my code. Here is what I still do.](https://newsletter.techworld-with-milan.com/p/agents-write-99-of-my-code-here-is)
+- [We Promised Three Months. It Took Nine.](https://newsletter.techworld-with-milan.com/p/we-promised-three-months-it-took)
+- [Why Most of What You Build Creates No Value](https://newsletter.techworld-with-milan.com/p/why-most-of-what-you-build-creates)
+<!-- NEWSLETTER-LIST:END -->
+
 **[Subscribe to Tech World With Milan »](https://newsletter.techworld-with-milan.com/)**
 
 ### Popular projects
