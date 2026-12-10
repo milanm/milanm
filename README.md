@@ -21,9 +21,9 @@ I write weekly on software engineering, architecture, and leadership. Join **50K
 Latest issues:
 
 <!-- NEWSLETTER-LIST:START -->
+- [Which AI tool for which job? My picks for every task.](https://newsletter.techworld-with-milan.com/p/which-ai-tool-for-which-job-my-picks)
 - [Agents write 99% of my code. Here is what I still do.](https://newsletter.techworld-with-milan.com/p/agents-write-99-of-my-code-here-is)
 - [We Promised Three Months. It Took Nine.](https://newsletter.techworld-with-milan.com/p/we-promised-three-months-it-took)
-- [Why Most of What You Build Creates No Value](https://newsletter.techworld-with-milan.com/p/why-most-of-what-you-build-creates)
 <!-- NEWSLETTER-LIST:END -->
 
 **[Subscribe to Tech World With Milan »](https://newsletter.techworld-with-milan.com/)**
